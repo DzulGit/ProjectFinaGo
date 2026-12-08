@@ -235,7 +235,7 @@ input {
 }
 
 .brand-logo {
-  height: 40px;
+  height: 54px;
   width: auto;
   display: block;
   object-fit: contain;
@@ -892,12 +892,13 @@ input {
 }
 
 .footer-logo {
-  height: 38px;
+  height: 46px;
   width: auto;
   display: block;
   object-fit: contain;
-  filter: brightness(0) invert(1);
-  opacity: 0.95;
+  background: #FFFFFF;
+  border-radius: 8px;
+  padding: 5px 8px;
 }
 
 .footer-copy {
@@ -2153,7 +2154,7 @@ input {
   }
 
   .brand-logo {
-    height: 36px;
+    height: 44px;
   }
 
   .hero-image-badge {
